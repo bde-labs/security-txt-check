@@ -1,0 +1,7 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Contact: https://example.com/security
+Expires: 2027-06-30T00:00:00Z
+-----BEGIN PGP SIGNATURE-----
+c3ludGhldGljLXNpZ25hdHVyZS1ub3QtcmVhbA==

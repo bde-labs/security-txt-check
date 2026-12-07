@@ -1,0 +1,16 @@
+{
+  "snapshot": "2026-03-07",
+  "source": "IANA security.txt Fields registry, as transcribed in docs/research/2026-11-28-rfc-9116-security-txt-grammar-errata-registry-and-validator-drift.md",
+  "fields": [
+    {"name": "Acknowledgments", "multiple": true, "added": "2021-07-13"},
+    {"name": "Bug-Bounty", "multiple": false, "added": "2026-03-07"},
+    {"name": "Canonical", "multiple": true, "added": "2021-07-13"},
+    {"name": "Contact", "multiple": true, "added": "2021-07-13"},
+    {"name": "CSAF", "multiple": true, "added": "2023-02-15"},
+    {"name": "Encryption", "multiple": true, "added": "2021-07-13"},
+    {"name": "Expires", "multiple": false, "added": "2021-07-13"},
+    {"name": "Hiring", "multiple": true, "added": "2021-07-13"},
+    {"name": "Policy", "multiple": true, "added": "2021-07-13"},
+    {"name": "Preferred-Languages", "multiple": false, "added": "2021-07-13"}
+  ]
+}

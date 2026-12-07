@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "security-txt-check"
+version = "0.1.0"
+description = "Lint local security.txt files against RFC 9116: required fields, Expires, Canonical, URI rules and signed framing."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["security-txt", "rfc9116", "vulnerability-disclosure", "linter", "security", "validation", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+security-txt-check = "security_txt_check.__main__:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/security-txt-check"
+Repository = "https://github.com/bde-labs/security-txt-check"
+Issues = "https://github.com/bde-labs/security-txt-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["security_txt_check*"]
+
+[tool.setuptools.package-data]
+security_txt_check = ["registry.json"]
