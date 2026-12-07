@@ -1,0 +1,7 @@
+Contact: https://example.com/security
+Contact: tel:+1-201-555-0123
+Expires: 2027-06-30T00:00:00Z
+Preferred-Languages: en, es, fr
+Encryption: openpgp4fpr:5f2de5521c63a801ab59ccb603d49de44b29100f
+CSAF: https://example.com/.well-known/csaf/provider-metadata.json
+Bug-Bounty: True
